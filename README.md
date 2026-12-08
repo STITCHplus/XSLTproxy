@@ -2,4 +2,4 @@
 
 This repository has moved to Codeberg.
 
-<https://codeberg.org/KBNLresearch/XSLTproxy>
+<https://codeberg.org/KBNLresearch/STITCHplus/src/branch/main/XSLTproxy>
